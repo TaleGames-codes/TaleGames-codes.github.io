@@ -16,14 +16,14 @@
     display:flex;flex-direction:column;align-items:center;
     text-align:center;
   }
+  .title{
+    font-size:1.75rem;font-weight:400;
+    margin:0 0 .6rem;
+  }
   .doghouse{
     width:60px;height:60px;display:block;
     pointer-events:none;user-select:none;
-    margin-bottom:.6rem;
-  }
-  .title{
-    font-size:1.75rem;font-weight:400;
-    margin:0 0 .75rem;
+    margin-bottom:.75rem;
   }
   .hint{
     font-size:.88rem;color:#0969da;
@@ -46,13 +46,13 @@
 
   <header class="top">
 
+    <h1 class="title">My doGHOME</h1>
+
     <svg class="doghouse" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
       <rect x="20" y="55" width="60" height="35" fill="#8b5a2b"/>
       <polygon points="15,58 50,25 85,58" fill="#a0522d"/>
       <path d="M42 90 V72 a8 8 0 0 1 16 0 V90 Z" fill="#f5deb3"/>
     </svg>
-
-    <h1 class="title">My doGHOME</h1>
 
     <a class="hint" href="javascript:void(0)">Don't click. It's empty.</a>
 
