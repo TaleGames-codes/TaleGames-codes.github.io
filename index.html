@@ -24,7 +24,9 @@
   .hint{
     margin-top:.9rem;
     font:400 .82rem/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
-    color:#0969da;cursor:pointer;
+    color:#0969da;
+    text-decoration:none;
+    cursor:pointer;
   }
   .hint:hover{text-decoration:underline}
 </style>
@@ -39,13 +41,7 @@
     <path d="M42 90 V72 a8 8 0 0 1 16 0 V90 Z" fill="#f5deb3"/>
   </svg>
 
-  <p class="hint" id="hint">Don't click. It's empty.</p>
-
-<script>
-  document.getElementById('hint').addEventListener('click', function(){
-    return void 0;
-  });
-</script>
+  <a class="hint" href="javascript:void(0)">Don't click. It's empty.</a>
 
 </body>
 </html>
