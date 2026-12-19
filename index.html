@@ -27,15 +27,6 @@
     color:#0969da;cursor:pointer;
   }
   .hint:hover{text-decoration:underline}
-  .code{
-    display:none;
-    margin-top:.5rem;
-    font:500 1.05rem/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
-    color:#57606a;background:#f6f8fa;
-    padding:.45rem .85rem;border-radius:6px;
-  }
-  .code.show{display:block;animation:fade .25s ease}
-  @keyframes fade{from{opacity:0}to{opacity:1}}
 </style>
 </head>
 <body>
@@ -50,11 +41,9 @@
 
   <p class="hint" id="hint">Don't click. It's empty.</p>
 
-  <p class="code" id="code">void 0</p>
-
 <script>
   document.getElementById('hint').addEventListener('click', function(){
-    document.getElementById('code').classList.add('show');
+    return void 0;
   });
 </script>
 
