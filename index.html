@@ -8,8 +8,9 @@
 <style>
   html,body{height:100%;margin:0}
   body{
-    min-width:900px;
-    overflow-x:auto;
+    min-width:820px;
+    min-height:680px;
+    overflow:auto;
     font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
     color:#1f2328;background:#fff;
   }
@@ -34,15 +35,19 @@
   .hint:hover{text-decoration:underline}
   .links{
     position:absolute;top:50%;transform:translateY(-50%);
-    left:clamp(24px,10vw,160px);
+    left:40px;
+    width:400px;
     list-style:none;padding:0;margin:0;
   }
-  .links li{font-size:.78rem;line-height:2}
+  .links li{
+    font-size:.78rem;line-height:2;
+    overflow-wrap:anywhere;
+  }
   .label{color:#57606a}
   .sep{color:#8b949e;padding:0 .4rem}
   .links a{color:#0969da;text-decoration:none}
   .links a:hover{text-decoration:underline}
-  .promo{margin-top:.6rem}
+  .promo{display:block;margin-top:.6rem}
   .more{margin-top:.35rem}
   .more a{display:inline-flex;align-items:center}
   .i{
@@ -62,8 +67,8 @@
   .suggest{margin-top:1.6em}
   .news{
     position:absolute;top:50%;transform:translateY(-50%);
-    right:clamp(24px,10vw,160px);
-    width:clamp(220px,26vw,320px);
+    right:40px;
+    width:300px;
   }
   .news-title{
     margin:0 0 .5rem;
