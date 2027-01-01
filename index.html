@@ -10,15 +10,15 @@
   body{
     margin:0;
     min-width:880px;
+    min-height:680px;
     overflow:auto;
     font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
     color:#1f2328;background:#fff;
     display:flex;
     flex-direction:column;
-    min-height:100%;
   }
   .top{
-    padding-top:5vh;
+    padding-top:8vh;
     display:flex;flex-direction:column;align-items:center;
     text-align:center;
   }
@@ -32,10 +32,30 @@
     margin-bottom:.75rem;
   }
   .hint{
+    display:block;
+    width:max-content;
+    margin:2.4em auto 0;
     font-size:.88rem;color:#0969da;
     text-decoration:none;cursor:pointer;
   }
   .hint:hover{text-decoration:underline}
+  .top-entry{
+    display:inline-flex;
+    align-items:center;
+    gap:5px;
+    margin-top:2.4em;
+    padding:5px 9px;
+    background:#fff;
+    border:1px solid #d0d7de;
+    border-radius:6px;
+    text-decoration:none;
+    color:#24292f;
+    font-size:.82rem;
+    white-space:nowrap;
+    transition:background .15s ease,border-color .15s ease;
+  }
+  .top-entry:hover{background:#f6f8fa;border-color:#afb8c1}
+  .top-entry-icon{display:block;line-height:0;flex:none}
   .mid{
     flex:1;
     display:flex;
@@ -110,7 +130,7 @@
     margin-bottom:.15rem;
   }
   .bottom{
-    padding-bottom:4vh;
+    padding-bottom:6vh;
     text-align:center;
   }
   .btn{
@@ -125,6 +145,28 @@
     transition:background .15s ease,border-color .15s ease;
   }
   .btn:hover{background:#f6f8fa;border-color:#afb8c1;text-decoration:none}
+
+  .pn-entry{
+    flex:none;
+    display:inline-flex;
+    align-items:center;
+    gap:5px;
+    align-self:flex-start;
+    margin-top:1.5rem;
+    margin-right:auto;
+    padding:5px 9px;
+    background:#fff;
+    border:1px solid #d0d7de;
+    border-radius:6px;
+    text-decoration:none;
+    color:#24292f;
+    font-size:.74rem;
+    white-space:nowrap;
+    transition:background .15s ease,border-color .15s ease;
+  }
+  .pn-entry:hover{background:#f6f8fa;border-color:#afb8c1}
+  .pn-entry-icon{display:block;line-height:0;flex:none}
+  .pn-entry-text{font-weight:500}
 </style>
 </head>
 <body>
@@ -140,6 +182,25 @@
     </svg>
 
     <a class="hint" href="javascript:void(0)">Don't click. It's empty.</a>
+
+    <a class="top-entry" href="./Programmer-News/" aria-label="Go to Programmer News">
+      <span class="top-entry-icon">
+        <svg viewBox="0 0 64 46" width="12" height="9" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="2" y="2" width="42" height="32" rx="3" fill="#e8dcc8" stroke="#8a7a63" stroke-width="2"/>
+          <rect x="7" y="7" width="33" height="22" rx="2" fill="#2b3a2f"/>
+          <path d="M9 26 L16 12 M14 28 L21 10 M19 28 L26 11" stroke="#5fd18a" stroke-width="1.2" opacity="0.55"/>
+          <rect x="17" y="34" width="12" height="4" fill="#d8ccb6" stroke="#8a7a63" stroke-width="1.5"/>
+          <rect x="11" y="38" width="24" height="3" rx="1.5" fill="#d8ccb6" stroke="#8a7a63" stroke-width="1.5"/>
+          <rect x="48" y="5" width="12" height="36" rx="2" fill="#e8dcc8" stroke="#8a7a63" stroke-width="2"/>
+          <rect x="51" y="10" width="6" height="2.5" rx="0.6" fill="#b8a98f"/>
+          <rect x="51" y="16" width="6" height="2.5" rx="0.6" fill="#b8a98f"/>
+          <circle cx="55" cy="36" r="1.6" fill="#5fd18a"/>
+          <rect x="50.5" y="24" width="7" height="1.2" fill="#c9bba1"/>
+          <rect x="50.5" y="27" width="7" height="1.2" fill="#c9bba1"/>
+        </svg>
+      </span>
+      <span>Go to Programmer News</span>
+    </a>
 
   </header>
 
@@ -162,6 +223,25 @@
         <a href="mailto:yitale8@gmail.com?subject=doGHOME%20Suggestion"><span class="b" aria-hidden="true">✦</span>Help inspire the developer. Share your suggestions</a>
       </li>
     </ul>
+
+    <a class="pn-entry" href="./Programmer-News/" aria-label="Go to Programmer News">
+      <span class="pn-entry-icon">
+        <svg viewBox="0 0 64 46" width="12" height="9" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="2" y="2" width="42" height="32" rx="3" fill="#e8dcc8" stroke="#8a7a63" stroke-width="2"/>
+          <rect x="7" y="7" width="33" height="22" rx="2" fill="#2b3a2f"/>
+          <path d="M9 26 L16 12 M14 28 L21 10 M19 28 L26 11" stroke="#5fd18a" stroke-width="1.2" opacity="0.55"/>
+          <rect x="17" y="34" width="12" height="4" fill="#d8ccb6" stroke="#8a7a63" stroke-width="1.5"/>
+          <rect x="11" y="38" width="24" height="3" rx="1.5" fill="#d8ccb6" stroke="#8a7a63" stroke-width="1.5"/>
+          <rect x="48" y="5" width="12" height="36" rx="2" fill="#e8dcc8" stroke="#8a7a63" stroke-width="2"/>
+          <rect x="51" y="10" width="6" height="2.5" rx="0.6" fill="#b8a98f"/>
+          <rect x="51" y="16" width="6" height="2.5" rx="0.6" fill="#b8a98f"/>
+          <circle cx="55" cy="36" r="1.6" fill="#5fd18a"/>
+          <rect x="50.5" y="24" width="7" height="1.2" fill="#c9bba1"/>
+          <rect x="50.5" y="27" width="7" height="1.2" fill="#c9bba1"/>
+        </svg>
+      </span>
+      <span class="pn-entry-text">Go to Programmer News</span>
+    </a>
 
     <aside class="news">
       <p class="news-title">NEWS:</p>
